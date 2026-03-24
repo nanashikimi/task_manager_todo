@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# PyCharm
+.idea/
+
+# VS Code(на всякий случай, мало ли)
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
